@@ -1,0 +1,13 @@
+name: astrbot_plugin_relay_meta_filter
+
+display_name: 中转元数据过滤器
+
+desc: 拦截部分 OpenAI 兼容中转把 finishReason/finishMessage 当成正文返回的问题，避免其被发送或转成语音。
+
+help: 无需手动触发。安装并加载后自动生效，对所有 Agent 的模型回复生效。
+
+version: v1.0.0
+
+author: local
+
+repo: https://github.com/Zdram/astrbot_plugin_relay_meta_filter
